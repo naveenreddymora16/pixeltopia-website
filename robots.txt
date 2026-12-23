@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://pixeltopia.in/sitemap.xml
